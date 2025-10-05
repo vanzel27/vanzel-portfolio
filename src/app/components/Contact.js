@@ -43,6 +43,12 @@ function IconWrapper({ icon, bgColor, textColor, target, isEmail }) {
 }
 
 export default function Contact() {
+  const GITHUB_URL = process.env.NEXT_PUBLIC_GITHUB_URL
+  const INSTAGRAM_URL = process.env.NEXT_PUBLIC_INSTAGRAM_URL
+  const TWITTER_URL = process.env.NEXT_PUBLIC_TWITTER_URL
+  const YOUTUBE_URL = process.env.NEXT_PUBLIC_YOUTUBE_URL
+  const LINKEDIN_URL = process.env.NEXT_PUBLIC_LINKEDIN_URL
+  const EMAIL = process.env.NEXT_PUBLIC_EMAIL
   return (
     <>
       <div className='md:w-1/2'>
@@ -171,15 +177,12 @@ export default function Contact() {
         </svg>
       </div>
       <div className='grid grid-cols-3 gap-3 md:w-1/2'>
-        <BlackIconWrapper
-          icon={faInstagram}
-          target='https://www.instagram.com/'
-        />
-        <RedIconWrapper icon={faXTwitter} target="https://x.com/" />
-        <BlackIconWrapper icon={faYoutube} target="https://www.youtube.com/" />
-        <RedIconWrapper icon={faLinkedinIn} target="https://www.linkedin.com/in/vanzeldsilva/" />
-        <BlackIconWrapper icon={faGithub} target="https://github.com/vanzel27"  />
-        <RedIconWrapper icon={faEnvelope} target="dsilvavanzel@gmail.com" isEmail />
+        <BlackIconWrapper icon={faInstagram} target={INSTAGRAM_URL} />
+        <RedIconWrapper icon={faXTwitter} target={TWITTER_URL} />
+        <BlackIconWrapper icon={faYoutube} target={YOUTUBE_URL} />
+        <RedIconWrapper icon={faLinkedinIn} target={LINKEDIN_URL} />
+        <BlackIconWrapper icon={faGithub} target={GITHUB_URL} />
+        <RedIconWrapper icon={faEnvelope} target={EMAIL} isEmail />
       </div>
     </>
   )

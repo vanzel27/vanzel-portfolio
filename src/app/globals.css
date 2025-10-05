@@ -9,7 +9,7 @@
 
 @font-face {
   font-family: "AfacadFlux";
-  src: url("/fonts/AfacadFlux.ttf") format("ttf");
+  src: url("/fonts/AfacadFlux.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
 }
@@ -21,17 +21,20 @@
   }
 }
 
+html,
 body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden; /* Prevent white bar / scrollbar */
+  background-color: #d6d3d1; /* same as bg-stone-200 */
   color: var(--foreground);
-  background: var(--background);
-  font-weight: 400;
-  font-style: normal;
   font-family: var(--font-afacad-flux), sans-serif;
 }
 
+/* Optional utility */
 @layer utilities {
   .text-balance {
     text-wrap: balance;
   }
 }
-
