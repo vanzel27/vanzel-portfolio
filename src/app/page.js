@@ -1,4 +1,5 @@
 'use client';
+
 import React, { useState } from 'react';
 import { GRIDS } from './constants';
 import { useTransition } from '@react-spring/web';
@@ -17,10 +18,12 @@ export default function Home() {
 
   return (
     <>
-      {transitions((style, item) => {
-        const Grid = item.Component;
-        return <Grid setCurrentGrid={setCurrentGrid} animatedStyles={style} />;
-      })}
+      <div className="flex flex-col items-center justify-center w-full min-h-screen px-4 sm:px-8 md:px-12">
+        {transitions((style, item) => {
+          const Grid = item.Component;
+          return <Grid setCurrentGrid={setCurrentGrid} animatedStyles={style} />;
+        })}
+      </div>
       <MemoizedFollowingCursor />
     </>
   );

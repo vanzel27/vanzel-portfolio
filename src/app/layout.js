@@ -34,7 +34,14 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={`${afacadFlux.variable} antialiased bg-stone-200 overflow-hidden`}>
+      <body
+        className={`
+          ${afacadFlux.variable} antialiased bg-stone-200
+          min-h-screen w-full 
+          overflow-x-hidden overflow-y-auto
+          flex flex-col
+        `}
+      >
         {children}
       </body>
     </html>

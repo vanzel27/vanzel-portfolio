@@ -39,7 +39,7 @@ export default function EducationGrid({ setCurrentGrid, animatedStyles }) {
       } else if (mumbaiDegreeIdx < mumbaiDegree.length) {
         setMumbaiDegreeIdx((prev) => prev + 1)
       }
-    }, 40)
+    }, 5)
 
     return () => {
       clearInterval(id)

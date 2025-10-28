@@ -31,11 +31,11 @@ export default function HomeGrid({ setCurrentGrid, animatedStyles }) {
     from: { scale: 0 },
     to: { scale: 1 },
     leave: { scale: 1 },
-    config: { easing: easings.easeInBack, delay: 300 },
+    config: { easing: easings.easeInBack, delay: 30 },
   })
 
   return (
-    <animated.div className="grid grid-cols-1 md:grid-cols-9 md:grid-rows-9 w-screen h-screen p-5 gap-5 bg-stone-200 overflow-hidden">
+    <animated.div className="grid grid-cols-1 md:grid-cols-9 md:grid-rows-9 w-screen h-screen p-5 gap-5 bg-stone-200">
       <animated.div style={animatedStyles} className="row-start-5 md:row-span-6 md:col-span-3">
         <animated.div
           style={trails[1]}

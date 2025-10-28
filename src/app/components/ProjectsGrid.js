@@ -50,7 +50,7 @@ export default function ProjectsGrid({ setCurrentGrid, animatedStyles }) {
       else if (plagiarismDescIdx < plagiarismDesc.length) setPlagiarismDescIdx((prev) => prev + 1)
       else if (portfolioIdx < portfolio.length) setPortfolioIdx((prev) => prev + 1)
       else if (portfolioDescIdx < portfolioDesc.length) setPortfolioDescIdx((prev) => prev + 1)
-    }, 40)
+    }, 5)
 
     return () => clearInterval(id)
   }, [

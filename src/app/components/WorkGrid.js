@@ -65,7 +65,7 @@ export default function WorkGrid({ setCurrentGrid, animatedStyles }) {
       } else if (darkhorseDescIdx < darkhorseDesc.length) {
         setDarkhorseDescIdx((prev) => prev + 1)
       }
-    }, 40)
+    }, 5)
 
     return () => {
       clearInterval(id)
